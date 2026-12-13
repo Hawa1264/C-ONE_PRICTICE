@@ -1,0 +1,11 @@
+C:\c#\student_result_calcultor\student_result_calcultor\bin\Debug\student_result_calcultor.exe.config
+C:\c#\student_result_calcultor\student_result_calcultor\bin\Debug\student_result_calcultor.exe
+C:\c#\student_result_calcultor\student_result_calcultor\bin\Debug\student_result_calcultor.pdb
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.csproj.AssemblyReference.cache
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.Form1.resources
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.Properties.Resources.resources
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.csproj.GenerateResource.cache
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.csproj.CoreCompileInputs.cache
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.exe
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.pdb
+C:\c#\student_result_calcultor\student_result_calcultor\obj\Debug\student_result_calcultor.exe.config
