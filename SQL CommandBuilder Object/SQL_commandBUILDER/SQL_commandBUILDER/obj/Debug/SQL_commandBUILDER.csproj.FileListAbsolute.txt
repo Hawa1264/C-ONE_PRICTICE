@@ -1,0 +1,11 @@
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\bin\Debug\SQL_commandBUILDER.exe.config
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\bin\Debug\SQL_commandBUILDER.exe
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\bin\Debug\SQL_commandBUILDER.pdb
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.csproj.AssemblyReference.cache
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.Form1.resources
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.Properties.Resources.resources
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.csproj.GenerateResource.cache
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.csproj.CoreCompileInputs.cache
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.exe
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.pdb
+C:\c#\SQL_commandBUILDER\SQL_commandBUILDER\obj\Debug\SQL_commandBUILDER.exe.config
